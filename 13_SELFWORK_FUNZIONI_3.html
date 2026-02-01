@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selfwork_Funzioni_3</title>
+</head>
+<body>
+    
+
+
+
+
+    <script>
+
+        function numero(n) {
+                if(n >= 0 && n < 10){
+                    return(`Output: 1 cifra`);
+                }else if (n >= 10 && n < 100){
+                    return(`Output: 2 cifre`);
+                }else if (n >= 100 && n < 1000){
+                    return(`Output: 3 cifre`);
+                }else if (n >= 1000 && n < 10000){
+                    return(`Output: 4 cifre`);
+                }else{
+                    return(`Output: troppo grande`);
+                }  
+        }
+
+        let n = Number(prompt(`Scegli un numero e scopri di quante cifre è composto`));
+        
+        let cifre = numero(n);
+        console.log(cifre);
+
+
+      
+    </script>
+
+</body>
+</html>
